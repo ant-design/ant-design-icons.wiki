@@ -85,7 +85,7 @@ packages/icons
 4. 检查名字准确无误、抽象树符合预期后，运行命令 `npm run icons:build` 进行编译
 5. 检查编译后的文件目录 `packages/icons/lib`
 6. 确保代码风格检查和测试通过：`npm run lint`, `npm run icons:test`
-7. 使用 `lerna` 打包发布 `lerna publish`
+7. ~使用 `lerna` 打包发布 `lerna publish`~ 到 `packages/icons` 下 `npm publish`
 
 ### 添加新图标
 
