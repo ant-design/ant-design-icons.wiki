@@ -6,4 +6,4 @@
 
 ## 添加 icon
 
-在 icons/svg 里添加新的 icon 之后，重新运行上面的命令即可。
+在 packages/icons/svg 里添加新的 icon 之后，重新运行上面的命令即可。
