@@ -2,7 +2,7 @@
 
 ## 构建方法
 
-进入 packages/icons-angular 目录并安装依赖后，执行 `npm run generate && npm run build:lib` 即可。
+进入 packages/icons-angular 目录并安装依赖后，执行 build.sh 即可。
 
 ## 添加 icon
 
