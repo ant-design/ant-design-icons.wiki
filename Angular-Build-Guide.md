@@ -6,4 +6,4 @@
 
 ## 添加 icon
 
-在 icons/svg 里添加新的 icon 之后，重新运行 Angular 的构建脚本即可。
+在 icons/svg 里添加新的 icon 之后，重新运行上面的命令即可。
